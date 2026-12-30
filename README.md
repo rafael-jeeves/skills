@@ -3,7 +3,7 @@
 useful agent skills for jeeves services and mostly Jeeves Mobile related stuff
 
 - `general/`: work in any repo. Symlink into `~/.claude/skills/`.
-- `jeeves-mobile/`: project-specific. Symlink into that project's `.claude/skills/` and list the link in its `.git/info/exclude`.
+- `jeeves-mobile/`: project-specific. Symlink into `~/.claude/skills/` with a `jeeves-` name prefix, so nothing changes in the project repo.
 
 Each skill is a folder with a `SKILL.md`.
 
