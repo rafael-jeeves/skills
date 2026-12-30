@@ -1,6 +1,6 @@
-# Skills
+# skills
 
-My source of truth for agent skills.
+useful agent skills for jeeves services and mostly Jeeves Mobile related stuff
 
 - `general/`: work in any repo. Symlink into `~/.claude/skills/`.
 - `jeeves-mobile/`: project-specific. Symlink into that project's `.claude/skills/` and list the link in its `.git/info/exclude`.
@@ -12,5 +12,3 @@ Each skill is a folder with a `SKILL.md`.
 ```bash
 ln -s "$PWD/general/<name>" ~/.claude/skills/<name>
 ```
-
-Never commit keys, `.env` values, keystores or certificates.
